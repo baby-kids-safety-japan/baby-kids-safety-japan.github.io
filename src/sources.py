@@ -41,6 +41,18 @@ SRC = {
     "caa_tobacco": (
         "Vol.628 たばこ誤飲 - 加熱式たばこも要注意!（消費者庁）",
         "https://www.caa.go.jp/policies/policy/consumer_safety/child/project_001/mail/20230529/"),
+    "caa_tobacco2025": (
+        "Vol.662 5月31日は世界禁煙デーです（みんなの消費安全ナビ from 消費者庁）",
+        "https://www.caa.go.jp/policies/policy/consumer_safety/child/project_001/mail/20250530/"),
+    "jrs_hikanetsu": (
+        "加熱式タバコや電子タバコに関する日本呼吸器学会の見解と提言（2019年12月11日改定・一般社団法人日本呼吸器学会・PDF）",
+        "https://www.jrs.or.jp/information/file/hikanetsu_kenkai_kaitei.pdf"),
+    "mhlw_hakusho": (
+        "喫煙と健康 喫煙の健康影響に関する検討会報告書（平成28年8月・厚生労働省・PDF）",
+        "https://www.mhlw.go.jp/content/000550455.pdf"),
+    "tokyo_shisha": (
+        "水たばこ（シーシャ）は一酸化炭素中毒の危険あり！（令和7年3月19日・東京都生活文化スポーツ局・PDF）",
+        "https://www.shouhiseikatu.metro.tokyo.lg.jp/anzen/test/documents/mizutabako_press.pdf"),
     "caa_food_choking": (
         "食品による子どもの窒息・誤嚥(ごえん)事故に注意!—気管支炎や肺炎を起こすおそれも、硬い豆やナッツ類等は5歳以下の子どもには食べさせないで—（消費者庁）",
         "https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_047/"),
