@@ -59,9 +59,12 @@ SRC = {
     "tokyo_shisha": (
         "水たばこ（シーシャ）は一酸化炭素中毒の危険あり！（令和7年3月19日・東京都生活文化スポーツ局・PDF）",
         "https://www.shouhiseikatu.metro.tokyo.lg.jp/anzen/test/documents/mizutabako_press.pdf"),
-    "caa_food_choking": (
-        "食品による子どもの窒息・誤嚥(ごえん)事故に注意!—気管支炎や肺炎を起こすおそれも、硬い豆やナッツ類等は5歳以下の子どもには食べさせないで—（消費者庁）",
-        "https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_047/"),
+    "jpeds_chissoku": (
+        "〜食品による窒息 子どもを守るためにできること〜（2025年8月改訂ver.3・日本小児科学会 こどもの生活環境改善委員会・PDF）",
+        "https://www.jpeds.or.jp/uploads/files/20250902_chissoku_Ver3.pdf"),
+    "caa_choking": (
+        "Vol.644 硬い豆やナッツ類をはじめとする食品での窒息や誤嚥に注意！（みんなの消費安全ナビ from 消費者庁）",
+        "https://www.caa.go.jp/policies/policy/consumer_safety/child/project_001/mail/20240122/"),
     "caa_bath_drowning": (
         "御家庭内での子どもの溺水事故に御注意ください!-入浴後はお風呂の水を抜く、ベビーゲートを設置するなどの対策を-（消費者庁）",
         "https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_052/"),
@@ -90,8 +93,8 @@ SRC = {
         "自転車損害賠償責任保険等への加入促進について（国土交通省 自転車活用推進本部）",
         "https://www.mlit.go.jp/road/bicycleuse/promotion/index.html"),
     "jsc_kanrika": (
-        "学校の管理下の災害［令和7年版］概況（日本スポーツ振興センター・PDF）",
-        "https://www.jpnsport.go.jp/anzen/Portals/0/anzen/anzen_school/R7_gakko_kanrika_saigai/R7-gaikyo.pdf"),
+        "学校等の管理下の災害［令和7年版］概況（日本スポーツ振興センター・PDF）",
+        "https://www.jpnsport.go.jp/anzen/mutual_aid/publication/under_school_supervision/osrs9e00000049mu-att/R7-gaikyo.pdf"),
     "jma_thunder": (
         "雷から身を守るには（気象庁）",
         "https://www.jma.go.jp/jma/kishou/know/toppuu/thunder4-3.html"),
@@ -481,8 +484,8 @@ SRC = {
         "子ども安全メール Vol.583 消毒剤・除菌剤の取扱いに留意しましょう。誤飲や眼に入る事故の発生が続いています！（消費者庁）",
         "https://www.caa.go.jp/policies/policy/consumer_safety/child/project_001/mail/20220228/"),
     "caa_trampoline": (
-        "遊戯施設におけるトランポリンでの事故にご注意ください！─骨折や、神経損傷等の重傷例も─（令和2年12月9日・消費者庁・PDF）",
-        "https://www.caa.go.jp/policies/policy/consumer_safety/caution/caution_044/assets/consumer_safety_cms204_20201209_03.pdf"),
+        "遊戯施設におけるトランポリンでの事故にご注意ください！─骨折や、神経損傷等の重傷例も─（令和2年12月9日・消費者庁／国民生活センター・PDF）",
+        "https://www.kokusen.go.jp/pdf/n-20201209_1.pdf"),
     "ncac_cart": (
         "医療機関ネットワークにみる店舗用ショッピングカートでの子どもの事故─転落時の頭部損傷のリスクが高く、危険です！─（平成28年12月7日・国民生活センター）",
         "https://www.kokusen.go.jp/news/data/n-20161207_1.html"),
