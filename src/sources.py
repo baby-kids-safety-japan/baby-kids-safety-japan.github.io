@@ -41,6 +41,12 @@ SRC = {
     "caa_tobacco": (
         "Vol.628 たばこ誤飲 - 加熱式たばこも要注意!（消費者庁）",
         "https://www.caa.go.jp/policies/policy/consumer_safety/child/project_001/mail/20230529/"),
+    "mhlw_kinen_manual": (
+        "禁煙支援マニュアル（令和6年度版・厚生労働省・PDF）",
+        "https://www.mhlw.go.jp/content/001737620.pdf"),
+    "jsts_clinic": (
+        "禁煙治療に保険が使える医療機関情報最新版（ニコチン依存症管理料算定医療機関）（一般社団法人日本禁煙学会）",
+        "http://www.nosmoke55.jp/nicotine/clinic.html"),
     "caa_tobacco2025": (
         "Vol.662 5月31日は世界禁煙デーです（みんなの消費安全ナビ from 消費者庁）",
         "https://www.caa.go.jp/policies/policy/consumer_safety/child/project_001/mail/20250530/"),

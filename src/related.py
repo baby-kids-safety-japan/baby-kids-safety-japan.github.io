@@ -31,7 +31,7 @@ THEMES = {
     "口に入れる・誤飲": [
         "baby-chemicals", "swallow-4m", "toys-4m", "poison",
         "disinfectant-1y", "poison-y3", "od-y10", "toothpaste-7m",
-        "smoke-pre",
+        "smoke-pre", "smoke-y3",
     ],
     "転落・落ちる": [
         "carrier", "fall-m0", "fall-bath", "fall-4m", "changing-table",
@@ -84,7 +84,7 @@ THEMES = {
         "milk-medicine",
     ],
     "泣きやまないときと、親のこころ": [
-        "cry-pre", "support-pre", "smoke-pre", "sbs", "hair-tourniquet",
+        "cry-pre", "support-pre", "smoke-pre", "smoke-y3", "sbs", "hair-tourniquet",
         "milk-medicine",
     ],
     "製品の選び方と使い方": [
