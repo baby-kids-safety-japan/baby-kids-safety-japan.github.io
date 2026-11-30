@@ -32,9 +32,12 @@ SRC = {
     "cfa_guideline": (
         "教育・保育施設等における事故防止及び事故発生時の対応のためのガイドライン（こども家庭庁）",
         "https://www.cfa.go.jp/policies/child-safety/effort/guideline/"),
-    "fukuyama_sbs": (
-        "赤ちゃんを守るために知っておきたい「乳幼児揺さぶられ症候群」とは？（福山市）",
-        "https://www.city.fukuyama.hiroshima.jp/site/kosodate/370395.html"),
+    "nagasaki_sbs": (
+        "赤ちゃんを激しく揺さぶらないで（2024年11月11日更新・長崎市 子育て応援情報サイト「イーカオ」）",
+        "https://www.city.nagasaki.lg.jp/site/e-kao/6384.html"),
+    "sakura_sbs": (
+        "赤ちゃんを激しく揺さぶらないで！（栃木県さくら市）",
+        "https://www.city.tochigi-sakura.lg.jp/education/000034/000212/p000548.html"),
     "ncac_button_battery": (
         "子どものボタン電池の誤飲事故に気をつけましょう！─電池の放電によるアルカリで消化管が損傷します─（国民生活センター）",
         "https://www.kokusen.go.jp/news/data/n-20240731_4.html"),
