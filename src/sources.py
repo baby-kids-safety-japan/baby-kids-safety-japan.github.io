@@ -20,6 +20,12 @@ SRC = {
     "jpeds_sbs": (
         "赤ちゃんを揺さぶらないで ─ 乳幼児揺さぶられ症候群（SBS）を予防しましょう（日本小児科学会 監訳・PDF）",
         "https://www.jpeds.or.jp/uploads/files/070815_shaken.pdf"),
+    "cfa_nakiyamanai": (
+        "赤ちゃんが泣きやまない 〜泣きへの理解と対処のために〜（こども家庭庁）",
+        "https://www.cfa.go.jp/policies/jidougyakutai/nakiyamanai"),
+    "cfa_nakiyamanai_dvd": (
+        "動画「赤ちゃんが泣きやまない 〜泣きへの理解と対処のために〜」全内容の文字資料（こども家庭庁・厚生労働省制作・PDF）",
+        "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/d6749ad9-a350-40b3-bca7-25a0ed06735a/789d9905/20230401_policies_jidougyakutai_nakiyamanai_01.pdf"),
     "niigata_sbs": (
         "赤ちゃんが泣いて困ったら（新潟市）",
         "https://www.city.niigata.lg.jp/kosodate/ninshin/life_stage/akachan/naki.html"),
